@@ -69,7 +69,9 @@ The strengths of such exams include the fact that they open up organised opportu
 You can also find alternatives if you fail to get a scholarship at the first instance. Flexible repayment education loans can assist in keeping costs down. Other medical colleges provide internal financial support or fee waivers depending on academic performance. The next step is that students may also research the local grants, state-specific funding programs, or simply reapply to the subsequent round of scholarship opportunities once the academic profile is enhanced. The most important factor is often persistence since, in most cases, a student receives funding after numerous attempts.
 ## Conclusion
 A career in medicine involves careful planning, dedication, and keeping money in mind. Scholarships are one of the ways that significantly reduce financial problems and give recognition to academic accomplishments. Through knowledge of opportunities, early preparation of documents, and focusing on exams such as AIPMST (Primary), future doctors can increase their chances of success. The decision to pursue the right [scholarship for medical students](https://www.aipmstprimary.co.in/about-aipmst-primary) is not only about financial support but also about receiving an opportunity to contribute to the long-term professional development and ensuring that future doctors can concentrate on learning and providing contributions to healthcare without any needless financial concerns.
-FAQs
+
+## FAQs
+
 **1. When should medical aspirants start applying for scholarships after 12th?**
 Right after the board examinations, students should start looking for and applying to prepare the correct documents and thus not miss the deadlines.
 
